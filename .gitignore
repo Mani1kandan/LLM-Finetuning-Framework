@@ -1,0 +1,46 @@
+# =========================
+# Virtual Environments
+# =========================
+finetune_env/
+venv/
+env/
+.venv/
+
+# =========================
+# Model Artifacts (Do NOT commit)
+# =========================
+lora_model/
+outputs/
+unsloth_compiled_cache/
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Jupyter / Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# HuggingFace / Torch cache (optional)
+# =========================
+.cache/
+.hf/

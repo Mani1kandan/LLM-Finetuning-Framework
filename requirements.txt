@@ -1,0 +1,17 @@
+# Core
+torch>=2.1.0
+transformers>=4.40.0
+datasets>=2.18.0
+accelerate>=0.30.0
+
+# Fine-tuning
+trl>=0.8.6
+peft>=0.11.0
+
+# Unsloth (LLM acceleration)
+unsloth
+
+# Utilities
+sentencepiece
+tqdm
+numpy
